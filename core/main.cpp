@@ -3,9 +3,9 @@
 
 #include <iostream>
 
-#include "ts2bin.h"
+#include "Compiler.h"
 
 int main () {
-    ts2bin lib = ts2bin();
+    auto compiler = ts2bin::Compiler();
     return 0;
 }

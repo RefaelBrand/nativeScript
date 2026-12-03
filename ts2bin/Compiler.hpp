@@ -8,6 +8,7 @@ namespace ts2bin
     {
     private:
         std::string _inputDir;
+        // Compiled files location, not the compiler executable cwd
         std::string _cwd;
 
     public:

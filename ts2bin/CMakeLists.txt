@@ -9,3 +9,5 @@ target_sources(ts2bin
     FILES
       Compiler.hpp
 )
+
+add_subdirectory(IR)

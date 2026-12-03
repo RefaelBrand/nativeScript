@@ -2,10 +2,17 @@
 // 7/12/2026
 
 #include <iostream>
+#include <string>
 
 #include "Compiler.h"
+#include "Utils.h"
+
+const std::string RELATIVE_TS_SCRIPT_LOCATION = "\\..\\ts";
 
 int main () {
-    auto compiler = ts2bin::Compiler();
+    Core::UtilsSingleton* utils = &Core::UtilsSingleton::getInstance();
+    std::string cwd = utils->getCwd();
+    std::string defaultInputDir = cwd + RELATIVE_TS_SCRIPT_LOCATION;
+    auto compiler = ts2bin::Compiler(defaultInputDir);
     return 0;
 }

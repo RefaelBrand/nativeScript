@@ -8,7 +8,7 @@ target_sources(nativeScript
     PUBLIC
     FILE_SET HEADERS
     FILES
-      Utils.h
+      Utils.hpp
 )
 
 target_link_libraries(nativeScript

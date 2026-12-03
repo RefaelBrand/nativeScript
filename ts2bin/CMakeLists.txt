@@ -7,5 +7,5 @@ target_sources(ts2bin
     PUBLIC
     FILE_SET HEADERS
     FILES
-      Compiler.h
+      Compiler.hpp
 )

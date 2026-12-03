@@ -4,8 +4,8 @@
 #include <iostream>
 #include <string>
 
-#include "Compiler.h"
-#include "Utils.h"
+#include "Compiler.hpp"
+#include "Utils.hpp"
 
 const std::string RELATIVE_TS_SCRIPT_LOCATION = "\\..\\ts";
 

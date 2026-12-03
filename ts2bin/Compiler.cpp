@@ -1,4 +1,4 @@
-#include "Compiler.h"
+#include "Compiler.hpp"
 
 using namespace ts2bin;
 

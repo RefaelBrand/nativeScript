@@ -10,6 +10,7 @@ namespace ts2bin
         std::string _inputDir;
         // Compiled files location, not the compiler executable cwd
         std::string _cwd;
+        bool _isDone;
 
     public:
         Compiler() = delete;
@@ -17,7 +18,7 @@ namespace ts2bin
         ~Compiler() = default;
 
         void start();
-        bool status();
+        bool isDone();
         std::string output();
     };
 } // namespace ts2bin

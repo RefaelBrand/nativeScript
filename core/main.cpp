@@ -14,5 +14,6 @@ int main () {
     std::string cwd = utils->getCwd();
     std::string defaultInputDir = cwd + RELATIVE_TS_SCRIPT_LOCATION;
     auto compiler = ts2bin::Compiler(defaultInputDir);
+    compiler.start();
     return 0;
 }

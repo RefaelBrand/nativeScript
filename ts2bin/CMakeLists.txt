@@ -10,4 +10,9 @@ target_sources(ts2bin
       Compiler.hpp
 )
 
+include_directories(
+                    IR
+                    transpiler
+)
+add_subdirectory(transpiler)
 add_subdirectory(IR)

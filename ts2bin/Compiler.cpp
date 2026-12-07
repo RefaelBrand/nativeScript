@@ -4,8 +4,10 @@ using namespace ts2bin;
 
 #include <iostream>
 
+#include "TypeCheck.hpp"
+
 Compiler::Compiler(std::string inputDir)
-    : _inputDir(inputDir)
+    : _inputDir(inputDir), _isDone(false)
 {
     std::cout << "hello from ts2bin constractor" << std::endl;
     std::cout << "compiling: " << inputDir << std::endl;
@@ -17,15 +19,18 @@ Compiler::Compiler(std::string inputDir)
  */
 void ts2bin::Compiler::start()
 {
+    std::string result = TypeCheck(_inputDir).execute();
+    std::cout << "TypeCheck Result: " << result << std::endl;
 }
 
 /**
- * Return false while the compilation is still in process.
- * true if it's done
+ * Return false while the compilation is in process.
+ * true if it's not.
+ * If the compiler hasn't been started yet, it will return true.
  */
-bool ts2bin::Compiler::status()
+bool ts2bin::Compiler::isDone()
 {
-    return false;
+    return _isDone;
 }
 
 /**
